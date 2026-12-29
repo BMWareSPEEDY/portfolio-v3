@@ -230,7 +230,7 @@ export const projectsData = {
       description:
         'A probabilistic football forecasting engine that predicts match outcomes and tournament paths. It blends Elo ratings, a weighted Negative Binomial Poisson goal model, Dixon-Coles low-score correction, and 10,000-run Monte Carlo simulation, then layers in live context such as squad news, injuries, weather, altitude, and bookmaker odds. A FastAPI backend serves a static JavaScript dashboard, and the model suite includes a full test suite.',
       tags: ['FastAPI', 'statsmodels', 'Poisson', 'Monte Carlo', 'Elo'],
-      github: '',
+      github: 'https://github.com/BMWareSPEEDY/world-cup-predictor',
       showcase: true,
       showcaseDescription:
         'Probabilistic World Cup forecasting using Poisson regression, Elo ratings, and 10,000-plus Monte Carlo simulations per tournament.'
@@ -244,7 +244,7 @@ export const projectsData = {
       description:
         'Two self-contained fluid systems in one project. The first is an interactive 2D implementation of Jos Stam stable fluids with semi-Lagrangian advection, vorticity confinement, and multi-color dye. The second is a GPU-accelerated 3D CFD wind tunnel built with Taichi that voxelizes imported OBJ or STL meshes, solves the pressure field with Red-Black Gauss-Seidel, renders 80,000 tracer particles and streamlines, and estimates drag and lift.',
       tags: ['Python', 'Taichi', 'NumPy', 'Computational Physics', 'GPU'],
-      github: '',
+      github: 'https://github.com/BMWareSPEEDY/fluid-simulation-cfd',
       showcase: true,
       showcaseDescription:
         'A Navier-Stokes fluid solver plus a GPU-accelerated 3D CFD wind tunnel with mesh voxelization and aerodynamic force estimation.'
@@ -326,7 +326,7 @@ export const projectsData = {
       description:
         'A multi-domain toolkit built for the MATE ROV 2026 underwater robotics competition. It measures the length of unknown objects from a photo using a known reference scale and a zoomed precision cursor with five-sample averaging, generates parametric 3D models and STLs for the coral-garden task, and runs a custom YOLOv8 detector to count invasive green crabs from images or a live camera. Organized as a clean Python package with firmware and a documented workflow.',
       tags: ['OpenCV', 'YOLOv8', 'SolidPython2', 'PyVista', 'OpenSCAD'],
-      github: '',
+      github: 'https://github.com/BMWareSPEEDY/materov-2026-toolkit',
       showcase: false
     },
     {
@@ -434,7 +434,7 @@ export const projectsData = {
       description:
         'A YOLOv8 detector that counts invasive European green crabs for the MATE ROV 2026 competition, running on a live camera or a still image. It lets the operator freeze a frame to count and annotate, then exports CSV evidence, and it trains on Apple Silicon GPU. Later folded into the larger MATE ROV toolkit.',
       tags: ['YOLOv8', 'PyTorch', 'OpenCV', 'ML'],
-      github: '',
+      github: 'https://github.com/BMWareSPEEDY/crab-counting-yolov8',
       showcase: false
     },
     {
