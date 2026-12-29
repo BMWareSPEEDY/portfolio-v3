@@ -286,7 +286,7 @@ export const projectsData = {
       description:
         'A native macOS graphical front-end for Homebrew. It browses and searches more than 5,000 packages with instant SQLite-backed search, installs, uninstalls, and updates packages through a throttled process runner, and adds storage analytics, smart recommendations, Spotlight integration, and native notifications. Written in Swift 6 with strict concurrency, it has zero external dependencies and includes unit tests.',
       tags: ['Swift 6', 'SwiftUI', 'SQLite', 'macOS'],
-      github: '',
+      github: 'https://github.com/BMWareSPEEDY/openbrew',
       showcase: true,
       showcaseDescription:
         'Native macOS Homebrew manager with instant 5,000-plus package search, storage analytics, and Spotlight integration.'
@@ -314,7 +314,7 @@ export const projectsData = {
       description:
         'The macOS companion to PeekGuard, built as a menu-bar utility. It watches the webcam in the background and blurs all connected displays the moment an unexpected face appears, even above full-screen apps, using one borderless panel per screen. It adds launch-at-login, wake-based auto-guard, a sensitivity control, and a browsing history log.',
       tags: ['SwiftUI', 'AppKit', 'Vision', 'macOS'],
-      github: '',
+      github: 'https://github.com/BMWareSPEEDY/peekguard-mac',
       showcase: false
     },
     {
