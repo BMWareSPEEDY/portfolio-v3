@@ -5,9 +5,9 @@ import { sanitizeHTML } from '../utils/sanitize.js';
 
 function normalizeBodyHtml(rawHtml) {
   if (!rawHtml) return '';
-  // Ensure relative assets/... paths resolve from site root on any route
+  // Keep assets/... relative so it works on both localhost and GitHub Pages subpaths
   return rawHtml
-    .replace(/(src|href)=(["'])assets\//gi, '$1=$2/assets/')
+    .replace(/(src|href)=(["'])\/assets\//gi, '$1=$2assets/')
     .replace(/<img(?![^>]*\bloading=)/gi, '<img loading="lazy" decoding="async"');
 }
 
@@ -103,7 +103,7 @@ export default function ArticleReaderModal({ item, onClose }) {
 
             <div className="reader-topbar">
               <span className="eyebrow">
-                {item.type === 'blog' ? 'Pit Wall · Field Note' : `Garage · ${item.project.status}`}
+                {item.type === 'blog' ? 'Note' : `Project · ${item.project.status}`}
               </span>
               <button
                 ref={closeBtnRef}

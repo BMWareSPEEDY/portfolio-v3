@@ -4,10 +4,10 @@ import { ArrowRight, ArrowUpRight } from 'lucide-react';
 
 const NAV_ITEMS = [
   { path: '/', index: '01', label: 'Home', meta: 'Overview' },
-  { path: '/garage', index: '02', label: 'Garage', count: '32' },
-  { path: '/trophies', index: '03', label: '3D Trophy Room', count: '20' },
-  { path: '/pit-wall', index: '04', label: 'Pit Wall', count: '14' },
-  { path: '/about', index: '05', label: 'About & Lights Out', meta: 'Driver Profile' }
+  { path: '/garage', index: '02', label: 'Projects', count: '32' },
+  { path: '/trophies', index: '03', label: 'Trophy Room', count: '20' },
+  { path: '/pit-wall', index: '04', label: 'Notes', count: '14' },
+  { path: '/about', index: '05', label: 'About', meta: 'Profile & Game' }
 ];
 
 export default function CornerMenu({ isOpen, setIsOpen, currentPath, onNavigate }) {

@@ -33,7 +33,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'platinum',
     accent: 0xb3f24f,
     scale: 1.08,
-    glbUrl: '/assets/trophies/wro_2026.glb',
+    glbUrl: 'assets/trophies/wro_2026.glb',
     glbHeight: 1.66,
     glbRotationY: 0.38
   },
@@ -42,7 +42,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'gold',
     accent: 0x4599fe,
     scale: 1.06,
-    glbUrl: '/assets/trophies/mate_rov.glb',
+    glbUrl: 'assets/trophies/mate_rov.glb',
     glbHeight: 1.48
   },
   techkriti26: {
@@ -50,7 +50,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'platinum',
     accent: 0xb3f24f,
     scale: 1.04,
-    glbUrl: '/assets/trophies/techkriti.glb',
+    glbUrl: 'assets/trophies/techkriti.glb',
     glbHeight: 1.50
   },
   materov: {
@@ -58,7 +58,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'electric_blue',
     accent: 0xe6edf7,
     scale: 1.02,
-    glbUrl: '/assets/trophies/mate_rov.glb',
+    glbUrl: 'assets/trophies/mate_rov.glb',
     glbHeight: 1.44
   },
   techkriti: {
@@ -66,7 +66,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'bronze',
     accent: 0xb3f24f,
     scale: 1.0,
-    glbUrl: '/assets/trophies/techkriti.glb',
+    glbUrl: 'assets/trophies/techkriti.glb',
     glbHeight: 1.44
   },
 
@@ -76,7 +76,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'gold',
     accent: 0xb3f24f,
     scale: 1.04,
-    certUrl: '/assets/veritas-excellence-award.png',
+    certUrl: 'assets/veritas-excellence-award.png',
     aspect: 1600 / 1131
   },
   icsc2026: {
@@ -84,7 +84,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'platinum',
     accent: 0x4599fe,
     scale: 1.0,
-    certUrl: '/assets/ICSC_final_round.pdf.png',
+    certUrl: 'assets/ICSC_final_round.pdf.png',
     aspect: 1653 / 2339
   },
   youthcodexai2026: {
@@ -92,7 +92,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'electric_blue',
     accent: 0x4599fe,
     scale: 1.0,
-    certUrl: '/assets/youthcodexai_2026.png',
+    certUrl: 'assets/youthcodexai_2026.png',
     aspect: 1600 / 1180
   },
   buildwithpython2026: {
@@ -100,7 +100,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'gold',
     accent: 0xf59e0b,
     scale: 1.04,
-    certUrl: '/assets/buildwithpython_2026.png',
+    certUrl: 'assets/buildwithpython_2026.png',
     aspect: 1999 / 1545
   },
   hackmars2026: {
@@ -108,7 +108,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'electric_blue',
     accent: 0x4599fe,
     scale: 1.0,
-    certUrl: '/assets/Hack_mars.pdf.png',
+    certUrl: 'assets/Hack_mars.pdf.png',
     aspect: 1000 / 772
   },
   norcalhacks2026: {
@@ -116,7 +116,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'titanium',
     accent: 0xb3f24f,
     scale: 1.0,
-    certUrl: '/assets/Norcal_hacks.pdf.png',
+    certUrl: 'assets/Norcal_hacks.pdf.png',
     aspect: 1000 / 709
   },
   perse: {
@@ -124,7 +124,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'titanium',
     accent: 0x94a3b8,
     scale: 1.0,
-    certUrl: '/assets/Perse_coding_certificate.pdf.png',
+    certUrl: 'assets/Perse_coding_certificate.pdf.png',
     aspect: 1000 / 707
   },
   tisbhacks2026: {
@@ -132,7 +132,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'titanium',
     accent: 0xb3f24f,
     scale: 1.0,
-    certUrl: '/assets/tisbhacks1_page-0001.jpg',
+    certUrl: 'assets/tisbhacks1_page-0001.jpg',
     aspect: 3409 / 2425
   },
   tisbhacks: {
@@ -140,7 +140,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'platinum',
     accent: 0x4599fe,
     scale: 1.0,
-    certUrl: '/assets/tisb_Hacks_2025_cert.png',
+    certUrl: 'assets/tisb_Hacks_2025_cert.png',
     aspect: 577 / 433
   },
 
@@ -150,7 +150,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'gold',
     accent: 0x4599fe,
     scale: 1.06,
-    glbUrl: '/assets/trophies/science_fair.glb',
+    glbUrl: 'assets/trophies/science_fair.glb',
     glbHeight: 1.48
   },
   odyssey: {
@@ -158,7 +158,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'balsa_bronze',
     accent: 0xe6edf7,
     scale: 1.04,
-    glbUrl: '/assets/trophies/odyssey_balsa.glb',
+    glbUrl: 'assets/trophies/odyssey_balsa.glb',
     glbHeight: 1.48
   },
   amo2026: {
@@ -166,7 +166,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'bronze',
     accent: 0xf59e0b,
     scale: 1.02,
-    certUrl: '/assets/amo_26.JPG',
+    certUrl: 'assets/amo_26.JPG',
     aspect: 1753 / 1275
   },
   abacus: {
@@ -174,7 +174,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'titanium',
     accent: 0xffcf5c,
     scale: 1.04,
-    glbUrl: '/assets/trophies/abacus.glb',
+    glbUrl: 'assets/trophies/abacus.glb',
     glbHeight: 1.38
   },
 
@@ -184,7 +184,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'platinum',
     accent: 0xb3f24f,
     scale: 1.1,
-    glbUrl: '/assets/trophies/karate.glb',
+    glbUrl: 'assets/trophies/karate.glb',
     glbHeight: 1.56,
     glbPreserveOrigin: true,
     preserveMaterials: true,
@@ -198,7 +198,7 @@ export const TROPHY_SPEC_BY_ID = {
     finish: 'gold',
     accent: 0xe6edf7,
     scale: 1.08,
-    glbUrl: '/assets/trophies/multisport.glb',
+    glbUrl: 'assets/trophies/multisport.glb',
     glbHeight: 1.50
   }
 };

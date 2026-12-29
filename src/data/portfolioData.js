@@ -17,7 +17,7 @@ export const profileInfo = {
   focus: 'Robotics & ML',
   github: 'https://github.com/BMWareSPEEDY',
   email: 'ayanshpaliwal2012@gmail.com',
-  portrait: '/assets/profile_picture_opt.webp',
+  portrait: 'assets/profile_picture_opt.webp',
   portraitWidth: 1200,
   portraitHeight: 900,
   portraitAlt: 'Ayansh Paliwal',
@@ -558,7 +558,7 @@ export const blogPostsData = {
     date: 'Nov 22, 2026',
     isoDate: '2026-11-22',
     readTime: '4 min read',
-    thumbnail: '/assets/veritas-excellence-award.webp',
+    thumbnail: 'assets/veritas-excellence-award.webp',
     thumbnailAlt: 'VERITAS AI Hackathon Excellence Award Certificate',
     thumbnailWidth: 1400,
     thumbnailHeight: 990,
@@ -570,7 +570,7 @@ export const blogPostsData = {
       <p>During Bengaluru monsoon cloudbursts, municipal flood-control rooms only have minutes to decide where to send limited mobile pumps, which underpasses to lock, and how to reroute public buses. Standard GPS ignores flood depth and routes vehicles straight into submerged streets, while traditional 2D hydraulic simulators like EPA SWMM take far too long to run during a live emergency. I built <strong>UrbanFLOW</strong> to turn real-time flood predictions into actionable dispatch in milliseconds.</p>
 
       <figure class="popup-media-figure">
-        <img src="/assets/veritas-excellence-award.webp" alt="VERITAS AI Hackathon Excellence Award Certificate" width="1400" height="990" loading="lazy" decoding="async" />
+        <img src="assets/veritas-excellence-award.webp" alt="VERITAS AI Hackathon Excellence Award Certificate" width="1400" height="990" loading="lazy" decoding="async" />
         <figcaption class="popup-media-caption">VERITAS AI Hackathon — Excellence Award</figcaption>
       </figure>
 
@@ -605,7 +605,7 @@ export const blogPostsData = {
     date: 'Oct 2026',
     isoDate: '2026-10-15',
     readTime: '4 min read',
-    thumbnail: '/assets/IMG_4175.webp',
+    thumbnail: 'assets/IMG_4175.webp',
     thumbnailAlt: 'Me at the WRO Asia-Pacific Open Championship',
     thumbnailWidth: 1400,
     thumbnailHeight: 1867,
@@ -615,7 +615,7 @@ export const blogPostsData = {
       <p>For this competition, I was part of <strong>Team YO ERROR 404</strong>, where we developed our robot through two major versions. We finished <strong>7th in Asia</strong> at the Asia-Pacific Open Championship.</p>
 
       <figure class="popup-media-figure">
-        <img src="/assets/IMG_4175.webp" alt="Me at the WRO Asia-Pacific Open Championship" width="1400" height="1867" loading="lazy" decoding="async" />
+        <img src="assets/IMG_4175.webp" alt="Me at the WRO Asia-Pacific Open Championship" width="1400" height="1867" loading="lazy" decoding="async" />
         <figcaption class="popup-media-caption">Me at the Asia-Pacific Open Championship</figcaption>
       </figure>
 
@@ -645,7 +645,7 @@ export const blogPostsData = {
 
       <h3>Resources</h3>
       <div class="popup-resources">
-        <a href="/assets/Engineering_Journal.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">Read Engineering Journal (PDF) &nearr;</a>
+        <a href="assets/Engineering_Journal.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">Read Engineering Journal (PDF) &nearr;</a>
         <a href="https://github.com/BMWareSPEEDY/WRO_yo_error_404" target="_blank" rel="noopener noreferrer" class="popup-btn">View GitHub Repository &nearr;</a>
         <a href="https://wro-association.org/" target="_blank" rel="noopener noreferrer" class="popup-btn">WRO Association &nearr;</a>
         <a href="https://wro-association.org/competition/future-engineers/" target="_blank" rel="noopener noreferrer" class="popup-btn">Future Engineers Competition &nearr;</a>
@@ -659,7 +659,7 @@ export const blogPostsData = {
     date: 'Sep 21, 2026',
     isoDate: '2026-09-21',
     readTime: '4 min read',
-    thumbnail: '/assets/ICSC_final_round.webp',
+    thumbnail: 'assets/ICSC_final_round.webp',
     thumbnailAlt: 'ICSC 2026 Finalist Certificate',
     thumbnailWidth: 1400,
     thumbnailHeight: 1981,
@@ -674,19 +674,19 @@ export const blogPostsData = {
 
       <div class="popup-media-grid">
         <figure class="popup-media-card">
-          <img src="/assets/ICSC_participation.webp" alt="ICSC 2026 Participation Certificate" width="1400" height="1981" loading="lazy" decoding="async" />
+          <img src="assets/ICSC_participation.webp" alt="ICSC 2026 Participation Certificate" width="1400" height="1981" loading="lazy" decoding="async" />
           <figcaption class="popup-media-caption">Qualification Round — Participation Certificate</figcaption>
         </figure>
         <figure class="popup-media-card">
-          <img src="/assets/ICSC_26_pre_final.webp" alt="ICSC 2026 Pre-Final Certificate" width="1400" height="1981" loading="lazy" decoding="async" />
+          <img src="assets/ICSC_26_pre_final.webp" alt="ICSC 2026 Pre-Final Certificate" width="1400" height="1981" loading="lazy" decoding="async" />
           <figcaption class="popup-media-caption">Pre-Final Round — Certificate of Completion</figcaption>
         </figure>
         <figure class="popup-media-card">
-          <img src="/assets/ICSC_final_round.webp" alt="ICSC 2026 Finalist Certificate" width="1400" height="1981" loading="lazy" decoding="async" />
+          <img src="assets/ICSC_final_round.webp" alt="ICSC 2026 Finalist Certificate" width="1400" height="1981" loading="lazy" decoding="async" />
           <figcaption class="popup-media-caption">Final Round — Finalist Certificate (Top 7%)</figcaption>
         </figure>
         <figure class="popup-media-card">
-          <img src="/assets/ICSC_performance_report.webp" alt="ICSC 2026 Performance Report" width="1400" height="1981" loading="lazy" decoding="async" />
+          <img src="assets/ICSC_performance_report.webp" alt="ICSC 2026 Performance Report" width="1400" height="1981" loading="lazy" decoding="async" />
           <figcaption class="popup-media-caption">Official 2026 Performance Report</figcaption>
         </figure>
       </div>
@@ -719,10 +719,10 @@ export const blogPostsData = {
 
       <h3>Resources</h3>
       <div class="popup-resources">
-        <a href="/assets/ICSC_participation.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">Participation Certificate (PDF) &nearr;</a>
-        <a href="/assets/ICSC_26_pre_final.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">Pre-Final Certificate (PDF) &nearr;</a>
-        <a href="/assets/ICSC_final_round.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">Finalist Certificate (PDF) &nearr;</a>
-        <a href="/assets/ICSC_performance_report.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">Performance Report (PDF) &nearr;</a>
+        <a href="assets/ICSC_participation.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">Participation Certificate (PDF) &nearr;</a>
+        <a href="assets/ICSC_26_pre_final.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">Pre-Final Certificate (PDF) &nearr;</a>
+        <a href="assets/ICSC_final_round.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">Finalist Certificate (PDF) &nearr;</a>
+        <a href="assets/ICSC_performance_report.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">Performance Report (PDF) &nearr;</a>
         <a href="https://icscompetition.org/" target="_blank" rel="noopener noreferrer" class="popup-btn">ICSC Official Site &nearr;</a>
         <a href="https://www.microsoft.com/en-us/research/project/project-silica/" target="_blank" rel="noopener noreferrer" class="popup-btn">Project Silica (Microsoft Research) &nearr;</a>
       </div>
@@ -735,7 +735,7 @@ export const blogPostsData = {
     date: 'Jun 28, 2026',
     isoDate: '2026-06-28',
     readTime: '4 min read',
-    thumbnail: '/assets/IMG_2333.webp',
+    thumbnail: 'assets/IMG_2333.webp',
     thumbnailAlt: 'Team Orcas MATE ROV 2026 Competition',
     thumbnailWidth: 1400,
     thumbnailHeight: 1867,
@@ -760,7 +760,7 @@ export const blogPostsData = {
       <p>To keep things efficient under our tight deadline, we opted for a robust, basic claw design. We bypassed a complex mechanical claw, steering clear of the time-consuming process of waterproofing a servo motor.</p>
 
       <figure class="popup-media-figure">
-        <img src="/assets/IMG_2333.webp" alt="Team Orcas MATE ROV 2026 Competition" width="1400" height="1867" loading="lazy" decoding="async" />
+        <img src="assets/IMG_2333.webp" alt="Team Orcas MATE ROV 2026 Competition" width="1400" height="1867" loading="lazy" decoding="async" />
         <figcaption class="popup-media-caption">Me after winning Nationals in India</figcaption>
       </figure>
 
@@ -795,7 +795,7 @@ export const blogPostsData = {
     date: 'Jun 15, 2026',
     isoDate: '2026-06-15',
     readTime: '5 min read',
-    thumbnail: '/assets/Hack_mars.webp',
+    thumbnail: 'assets/Hack_mars.webp',
     thumbnailAlt: 'Hackmars 2026 Track Winner Certificate',
     thumbnailWidth: 1000,
     thumbnailHeight: 772,
@@ -808,7 +808,7 @@ export const blogPostsData = {
       <p>As a student and software developer, I spend upwards of 8 to 10 hours a day glued to my laptop screen, hunched over lines of code and technical text. Over time, I noticed recurring shoulder fatigue, a stiff neck, and a massive drop in my mental focus during long study blocks. When I looked at existing posture tracking apps on the market, I realized they all shared the same major flaws: they were either massive resource hogs that drained laptop batteries, or they required streaming raw webcam feeds to external cloud servers. For a workspace utility, that felt like an unnecessary privacy violation. I wanted to build a solution that treated my camera as a fully localized, private biomechanical sensor—giving me deep workspace wellness insights without sacrificing my data or melting my computer's CPU.</p>
 
       <figure class="popup-media-figure">
-        <img src="/assets/Hack_mars.webp" alt="Hackmars 2026 Track Winner Certificate" width="1000" height="772" loading="lazy" decoding="async" />
+        <img src="assets/Hack_mars.webp" alt="Hackmars 2026 Track Winner Certificate" width="1000" height="772" loading="lazy" decoding="async" />
         <figcaption class="popup-media-caption">Hackmars 2026 Track Winner Certificate</figcaption>
       </figure>
 
@@ -855,7 +855,7 @@ export const blogPostsData = {
 
       <h3>Resources</h3>
       <div class="popup-resources">
-        <a href="/assets/Hack_mars.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">View Certificate PDF &nearr;</a>
+        <a href="assets/Hack_mars.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">View Certificate PDF &nearr;</a>
       </div>
     `
   },
@@ -866,7 +866,7 @@ export const blogPostsData = {
     date: 'May 10, 2026',
     isoDate: '2026-05-10',
     readTime: '4 min read',
-    thumbnail: '/assets/Norcal_hacks.webp',
+    thumbnail: 'assets/Norcal_hacks.webp',
     thumbnailAlt: 'NorCal Hacks 2026 Track Winner Certificate',
     thumbnailWidth: 1000,
     thumbnailHeight: 709,
@@ -880,7 +880,7 @@ export const blogPostsData = {
       <p>I realized that TISB didn't just need a marketplace; it needed a bridge. Inspired by the Human Interaction theme, I set out to create Verde — a platform that transforms recycling into a social, peer-to-peer connection that benefits both students' wallets and the planet.</p>
 
       <figure class="popup-media-figure">
-        <img src="/assets/Norcal_hacks.webp" alt="NorCal Hacks 2026 Track Winner Certificate" width="1000" height="709" loading="lazy" decoding="async" />
+        <img src="assets/Norcal_hacks.webp" alt="NorCal Hacks 2026 Track Winner Certificate" width="1000" height="709" loading="lazy" decoding="async" />
         <figcaption class="popup-media-caption">NorCal Hacks 2026 Track Winner Certificate</figcaption>
       </figure>
 
@@ -927,7 +927,7 @@ export const blogPostsData = {
 
       <h3>Resources</h3>
       <div class="popup-resources">
-        <a href="/assets/Norcal_hacks.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">View Certificate PDF &nearr;</a>
+        <a href="assets/Norcal_hacks.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">View Certificate PDF &nearr;</a>
       </div>
     `
   },
@@ -938,7 +938,7 @@ export const blogPostsData = {
     date: 'Apr 3, 2026',
     isoDate: '2026-04-03',
     readTime: '3 min read',
-    thumbnail: '/assets/IITK-manoeuver.webp',
+    thumbnail: 'assets/IITK-manoeuver.webp',
     thumbnailAlt: "Techkriti '26 Maneuver 2nd Place Certificate",
     thumbnailWidth: 1400,
     thumbnailHeight: 989,
@@ -949,11 +949,11 @@ export const blogPostsData = {
 
       <div class="popup-media-grid">
         <figure class="popup-media-card">
-          <img src="/assets/IITK-manoeuver.webp" alt="Techkriti '26 Maneuver 2nd Place Certificate" width="1400" height="989" loading="lazy" decoding="async" />
+          <img src="assets/IITK-manoeuver.webp" alt="Techkriti '26 Maneuver 2nd Place Certificate" width="1400" height="989" loading="lazy" decoding="async" />
           <figcaption class="popup-media-caption">Maneuver – 2nd Place Certificate</figcaption>
         </figure>
         <figure class="popup-media-card">
-          <img src="/assets/IITK-IARC.webp" alt="Techkriti '26 IARC 3rd Place Certificate" width="1400" height="989" loading="lazy" decoding="async" />
+          <img src="assets/IITK-IARC.webp" alt="Techkriti '26 IARC 3rd Place Certificate" width="1400" height="989" loading="lazy" decoding="async" />
           <figcaption class="popup-media-caption">IARC – 3rd Place Certificate</figcaption>
         </figure>
       </div>
@@ -989,8 +989,8 @@ export const blogPostsData = {
 
       <h3>Resources</h3>
       <div class="popup-resources">
-        <a href="/assets/IITK-manoeuver.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">Maneuver Certificate PDF &nearr;</a>
-        <a href="/assets/IITK-IARC.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">IARC Certificate PDF &nearr;</a>
+        <a href="assets/IITK-manoeuver.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">Maneuver Certificate PDF &nearr;</a>
+        <a href="assets/IITK-IARC.pdf" target="_blank" rel="noopener noreferrer" class="popup-btn">IARC Certificate PDF &nearr;</a>
         <a href="https://techkriti.org/" target="_blank" rel="noopener noreferrer" class="popup-btn">Techkriti IIT Kanpur &nearr;</a>
       </div>
     `
@@ -1002,7 +1002,7 @@ export const blogPostsData = {
     date: 'Mar 23, 2026',
     isoDate: '2026-03-23',
     readTime: '2 min read',
-    thumbnail: '/assets/amo_26.webp',
+    thumbnail: 'assets/amo_26.webp',
     thumbnailAlt: 'AMO Bronze Certificate',
     thumbnailWidth: 1400,
     thumbnailHeight: 1018,
@@ -1014,7 +1014,7 @@ export const blogPostsData = {
       <p>For around two to three months before the test, I spent a lot of my free time grinding through textbooks and past papers. But over time, things slowly started to click. Patterns made more sense, and I got better at approaching problems. It was tough, but I just treated every mistake as part of the process and kept going.</p>
 
       <figure class="popup-media-figure">
-        <img src="/assets/amo_26.webp" alt="AMO Bronze Certificate" width="1400" height="1018" loading="lazy" decoding="async" />
+        <img src="assets/amo_26.webp" alt="AMO Bronze Certificate" width="1400" height="1018" loading="lazy" decoding="async" />
         <figcaption class="popup-media-caption">American Mathematics Olympiad Bronze Medal Certificate</figcaption>
       </figure>
 
@@ -1035,7 +1035,7 @@ export const blogPostsData = {
     date: 'Feb 14, 2026',
     isoDate: '2026-02-14',
     readTime: '3 min read',
-    thumbnail: '/assets/tisbhacks1_page-0001.webp',
+    thumbnail: 'assets/tisbhacks1_page-0001.webp',
     thumbnailAlt: 'Verde UI Screen 1',
     thumbnailWidth: 1400,
     thumbnailHeight: 996,
@@ -1046,11 +1046,11 @@ export const blogPostsData = {
 
       <div class="popup-media-grid">
         <figure class="popup-media-card">
-          <img src="/assets/tisbhacks1_page-0001.webp" alt="Verde UI Screen 1" width="1400" height="996" loading="lazy" decoding="async" />
+          <img src="assets/tisbhacks1_page-0001.webp" alt="Verde UI Screen 1" width="1400" height="996" loading="lazy" decoding="async" />
           <figcaption class="popup-media-caption">Verde Marketplace Feed &amp; Categories</figcaption>
         </figure>
         <figure class="popup-media-card">
-          <img src="/assets/tisbhacks1_page-0002.webp" alt="Verde UI Screen 2" width="1400" height="999" loading="lazy" decoding="async" />
+          <img src="assets/tisbhacks1_page-0002.webp" alt="Verde UI Screen 2" width="1400" height="999" loading="lazy" decoding="async" />
           <figcaption class="popup-media-caption">Listing Detail &amp; Direct Chat</figcaption>
         </figure>
       </div>
@@ -1085,7 +1085,7 @@ export const blogPostsData = {
     date: 'Jun 23, 2025',
     isoDate: '2025-06-23',
     readTime: '2 min read',
-    thumbnail: '/assets/materov_2025.webp',
+    thumbnail: 'assets/materov_2025.webp',
     thumbnailAlt: 'MATE ROV 2025 Team Bullsharks',
     thumbnailWidth: 1600,
     thumbnailHeight: 1200,
@@ -1095,7 +1095,7 @@ export const blogPostsData = {
       <p>Secured first place at the MateROV regional competition as part of a 10-member team. Together, we engineered an underwater ROV capable of executing complex underwater missions. We later qualified for the international finals held in Alpena, Michigan, USA, where we proudly placed 35th globally — a strong showing for our first time at the event.</p>
 
       <figure class="popup-media-figure">
-        <img src="/assets/materov_2025.webp" alt="MATE ROV 2025 Team Bullsharks" width="1600" height="1200" loading="lazy" decoding="async" />
+        <img src="assets/materov_2025.webp" alt="MATE ROV 2025 Team Bullsharks" width="1600" height="1200" loading="lazy" decoding="async" />
         <figcaption class="popup-media-caption">MATE ROV 2025 Team Bullsharks</figcaption>
       </figure>
 
@@ -1120,7 +1120,7 @@ export const blogPostsData = {
     date: 'Mar 30, 2025',
     isoDate: '2025-03-30',
     readTime: '2 min read',
-    thumbnail: '/assets/techkriti_2025.webp',
+    thumbnail: 'assets/techkriti_2025.webp',
     thumbnailAlt: 'Techkriti Competition Certificate',
     thumbnailWidth: 1280,
     thumbnailHeight: 904,
@@ -1130,7 +1130,7 @@ export const blogPostsData = {
       <p>My team and I participated in three competitions at IIT Kanpur's annual techfest. We earned <strong>2nd place in IARC</strong>, placed 10th in our category in Robowars, and secured 12th place in Maneuver. The experience was both enriching and inspiring, as I had the opportunity to connect with like-minded peers from across the country who share a passion for robotics.</p>
 
       <figure class="popup-media-figure">
-        <img src="/assets/techkriti_2025.webp" alt="Techkriti Competition Certificate" width="1280" height="904" loading="lazy" decoding="async" />
+        <img src="assets/techkriti_2025.webp" alt="Techkriti Competition Certificate" width="1280" height="904" loading="lazy" decoding="async" />
         <figcaption class="popup-media-caption">Techkriti Competition Certificate &amp; Team Recognition</figcaption>
       </figure>
 
@@ -1156,7 +1156,7 @@ export const blogPostsData = {
     date: 'Mar 21, 2025',
     isoDate: '2025-03-21',
     readTime: '2 min read',
-    thumbnail: '/assets/Science_Fair_Trophy.webp',
+    thumbnail: 'assets/Science_Fair_Trophy.webp',
     thumbnailAlt: 'Science Fair Winning Trophy',
     thumbnailWidth: 433,
     thumbnailHeight: 577,
@@ -1166,7 +1166,7 @@ export const blogPostsData = {
       <p>After two months of hard work, my team of five and I won first place in the Science Fair under the <strong>Still Model category</strong>. As the team leader, I was responsible for designing the model.</p>
 
       <figure class="popup-media-figure">
-        <img src="/assets/Science_Fair_Trophy.webp" alt="Science Fair Winning Trophy" width="433" height="577" loading="lazy" decoding="async" />
+        <img src="assets/Science_Fair_Trophy.webp" alt="Science Fair Winning Trophy" width="433" height="577" loading="lazy" decoding="async" />
         <figcaption class="popup-media-caption">1st Place Science Fair Trophy</figcaption>
       </figure>
 
@@ -1220,7 +1220,7 @@ export const blogPostsData = {
     date: 'Jan 26, 2025',
     isoDate: '2025-01-26',
     readTime: '2 min read',
-    thumbnail: '/assets/tisb_Hacks_2025.webp',
+    thumbnail: 'assets/tisb_Hacks_2025.webp',
     thumbnailAlt: 'TISB Hacks Competition Certificate',
     thumbnailWidth: 577,
     thumbnailHeight: 433,
@@ -1232,7 +1232,7 @@ export const blogPostsData = {
       <p>My teammate and I developed an app that tracks meteors, allowing users to view detailed information and locations of meteor sightings. I was responsible for the front-end and overall app development, while my teammate handled the backend, which scraped a government database for relevant meteor data. Despite the tight deadline of the hackathon, I successfully built a user-friendly interface that effectively presented the extracted data in a clear and accessible format.</p>
 
       <figure class="popup-media-figure">
-        <img src="/assets/tisb_Hacks_2025.webp" alt="TISB Hacks Competition Certificate" width="577" height="433" loading="lazy" decoding="async" />
+        <img src="assets/tisb_Hacks_2025.webp" alt="TISB Hacks Competition Certificate" width="577" height="433" loading="lazy" decoding="async" />
         <figcaption class="popup-media-caption">TISB Hacks Certificate of Participation</figcaption>
       </figure>
 
@@ -1344,7 +1344,7 @@ export const achievementsData = {
       date: '2026',
       description:
         'Competed in the Perse Coding Challenge, solving complex algorithmic problems and coding challenges under timed conditions.',
-      pdfUrl: '/assets/Perse_coding_certificate.pdf'
+      pdfUrl: 'assets/Perse_coding_certificate.pdf'
     },
     {
       id: 'tisbhacks2026',

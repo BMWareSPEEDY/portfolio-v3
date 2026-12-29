@@ -15,10 +15,10 @@ const VALID_ROUTES = new Set(['/', '/garage', '/trophies', '/pit-wall', '/about'
 
 const ROUTE_TITLES = {
   '/': 'Ayansh Paliwal — Portfolio',
-  '/garage': 'Garage (32) — Ayansh Paliwal',
-  '/trophies': '3D Trophy Room — Ayansh Paliwal',
-  '/pit-wall': 'Pit Wall (14) — Ayansh Paliwal',
-  '/about': 'Driver Profile & Lights Out — Ayansh Paliwal'
+  '/garage': 'Projects (32) — Ayansh Paliwal',
+  '/trophies': 'Trophy Room — Ayansh Paliwal',
+  '/pit-wall': 'Notes (14) — Ayansh Paliwal',
+  '/about': 'About — Ayansh Paliwal'
 };
 
 function normalizeRoute(raw) {
@@ -170,7 +170,7 @@ export default function App() {
                   navigate('/garage');
                 }}
               >
-                Garage
+                Projects
               </a>
               <a
                 href="#/trophies"
@@ -179,7 +179,7 @@ export default function App() {
                   navigate('/trophies');
                 }}
               >
-                3D Trophy Room
+                Trophy Room
               </a>
               <a
                 href="#/pit-wall"
@@ -188,7 +188,7 @@ export default function App() {
                   navigate('/pit-wall');
                 }}
               >
-                Pit Wall
+                Notes
               </a>
               <a
                 href="#/about"

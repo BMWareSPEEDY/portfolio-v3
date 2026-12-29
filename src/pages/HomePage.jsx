@@ -111,16 +111,24 @@ export default function HomePage({ onNavigate, onOpenBlog, onOpenProject }) {
 
   return (
     <div className="home-page">
-      {/* Band 1 — Full-Bleed OpenGL Hero (100svh) */}
+      {/* Band 1 — Full-Bleed Image Collage Hero (100svh) */}
       <section ref={heroRef} className="hero-band" aria-label="Introduction">
-        <OpenGLHeroCanvas scrollProgress={heroScrollProgress} />
+        <div className="hero-collage-bg" aria-hidden="true">
+          <img src="assets/hero_bg.webp" alt="" className="hero-collage-tile tile-1" loading="eager" decoding="async" />
+          <img src="assets/IMG_4175.webp" alt="" className="hero-collage-tile tile-2" loading="eager" decoding="async" />
+          <img src="assets/IMG_2333.webp" alt="" className="hero-collage-tile tile-3" loading="eager" decoding="async" />
+          <img src="assets/materov_2025.webp" alt="" className="hero-collage-tile tile-4" loading="eager" decoding="async" />
+          <img src="assets/techkriti_2025.webp" alt="" className="hero-collage-tile tile-5" loading="eager" decoding="async" />
+          <img src="assets/tisb_Hacks_2025.webp" alt="" className="hero-collage-tile tile-6" loading="eager" decoding="async" />
+          <div className="hero-collage-scrim" />
+        </div>
 
         <div className="grid-12 hero-inner">
           <div className="col-9 start-1 hero-copy">
-            <h1 className="hero-headline">Built in Bengaluru. Raced across Asia.</h1>
+            <h1 className="hero-headline">Building robots, AI, and tools from scratch.</h1>
             <p className="hero-subhead">
-              9th-grade builder at TISB designing autonomous robots, local-first AI tools, and
-              systems from scratch.
+              9th-grade student at TISB, Bengaluru — working on autonomous systems, local-first
+              software, and machine learning.
             </p>
             <div className="hero-actions">
               <a
@@ -131,7 +139,7 @@ export default function HomePage({ onNavigate, onOpenBlog, onOpenProject }) {
                   onNavigate('/garage');
                 }}
               >
-                <span>Explore the Garage</span>
+                <span>Explore Projects</span>
                 <ArrowRight size={16} aria-hidden="true" />
               </a>
               <a
@@ -142,7 +150,7 @@ export default function HomePage({ onNavigate, onOpenBlog, onOpenProject }) {
                   onNavigate('/trophies');
                 }}
               >
-                <span>Enter 3D Trophy Room</span>
+                <span>Trophy Room</span>
                 <ArrowUpRight size={16} aria-hidden="true" />
               </a>
             </div>
@@ -168,7 +176,7 @@ export default function HomePage({ onNavigate, onOpenBlog, onOpenProject }) {
           <figure ref={portraitRef} className="col-5 start-1 bio-portrait-wrap">
             <div className="bio-portrait-frame">
               <motion.img
-                src={profileInfo?.portrait || '/assets/profile_picture_opt.webp'}
+                src={profileInfo?.portrait || 'assets/profile_picture_opt.webp'}
                 alt={profileInfo?.portraitAlt || 'Ayansh Paliwal'}
                 width={profileInfo?.portraitWidth || 1200}
                 height={profileInfo?.portraitHeight || 900}
@@ -242,7 +250,7 @@ export default function HomePage({ onNavigate, onOpenBlog, onOpenProject }) {
                   onNavigate('/about');
                 }}
               >
-                <span>Driver Profile &amp; Education</span>
+                <span>About &amp; Education</span>
                 <ArrowRight size={17} aria-hidden="true" />
               </a>
             </div>
@@ -291,7 +299,7 @@ export default function HomePage({ onNavigate, onOpenBlog, onOpenProject }) {
                 onNavigate('/trophies');
               }}
             >
-              <span>Enter the 3D Trophy Room &amp; all 20 awards</span>
+              <span>See all 20 awards &amp; 3D Trophy Room</span>
               <ArrowRight size={18} aria-hidden="true" />
             </a>
           </div>
@@ -350,7 +358,7 @@ export default function HomePage({ onNavigate, onOpenBlog, onOpenProject }) {
                 onNavigate('/garage');
               }}
             >
-              <span>Open full Garage ({totalProjects} builds)</span>
+              <span>All {totalProjects} projects</span>
               <ArrowRight size={16} aria-hidden="true" />
             </a>
           </div>
@@ -393,28 +401,15 @@ export default function HomePage({ onNavigate, onOpenBlog, onOpenProject }) {
             <ScrollHairline />
           </div>
 
-          <div className="col-12 start-1 bench-footer">
-            <a
-              href="#/trophies"
-              className="pill-ink"
-              onClick={(e) => {
-                e.preventDefault();
-                onNavigate('/trophies');
-              }}
-            >
-              <span>Inspect 3D Trophy Room</span>
-              <ArrowRight size={16} aria-hidden="true" />
-            </a>
-          </div>
         </div>
       </section>
 
-      {/* Band 7 — Pit Wall Playlist & Lights Out */}
+      {/* Band 7 — Recent Notes & Lights Out */}
       <section className="band pitwall-lights-band" aria-labelledby="pitwall-home-heading">
         <div className="grid-12 pitwall-lights-grid">
           <div className="col-6 start-1 pitwall-playlist-col">
             <h2 id="pitwall-home-heading" className="section-display-sm">
-              Logs from the paddock.
+              Recent notes.
             </h2>
 
             <ul className="playlist-list">
@@ -443,7 +438,7 @@ export default function HomePage({ onNavigate, onOpenBlog, onOpenProject }) {
                 onNavigate('/pit-wall');
               }}
             >
-              <span>Read all {totalNotes} field notes</span>
+              <span>Read all {totalNotes} notes</span>
               <ArrowRight size={17} aria-hidden="true" />
             </a>
           </div>
