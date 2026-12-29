@@ -1,0 +1,218 @@
+/* ============================================================================
+   motion-fx.css
+   Scoped styles for OpenGLHeroCanvas, ScrollFocusStatement, ScanlineGraphic,
+   ScrollHairline, and OdometerNumber.
+   Compositor-only properties only (transform, opacity, filter, clip-path).
+   Single accent: var(--accent, #b3f24f).
+   ============================================================================ */
+
+/* ----------------------------------------------------------------------------
+   1. OpenGLHeroCanvas
+   ---------------------------------------------------------------------------- */
+.mfx-hero-stage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  background-color: var(--bg-deep, #080d17);
+  z-index: 0;
+}
+
+.mfx-hero-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.mfx-hero-fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background:
+    radial-gradient(
+      68% 62% at 74% 46%,
+      rgba(20, 33, 61, 0.92) 0%,
+      rgba(13, 21, 38, 0.56) 52%,
+      rgba(8, 13, 23, 0) 100%
+    ),
+    linear-gradient(
+      118deg,
+      var(--bg-deep, #080d17) 0%,
+      #0c1425 46%,
+      var(--bg-mid, #14213d) 78%,
+      var(--bg-deep, #080d17) 100%
+    );
+}
+
+.mfx-hero-fallback::after {
+  content: '';
+  position: absolute;
+  left: 34%;
+  right: 6%;
+  top: 29%;
+  height: 1px;
+  transform: rotate(-3.5deg);
+  background: linear-gradient(
+    90deg,
+    rgba(179, 242, 79, 0) 0%,
+    rgba(179, 242, 79, 0.52) 48%,
+    rgba(179, 242, 79, 0.72) 74%,
+    rgba(179, 242, 79, 0) 100%
+  );
+  opacity: 0.72;
+}
+
+.mfx-hero-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(8, 13, 23, 0.22) 0%,
+    rgba(8, 13, 23, 0) 24%,
+    rgba(8, 13, 23, 0) 76%,
+    var(--bg-deep, #080d17) 100%
+  );
+}
+
+/* ----------------------------------------------------------------------------
+   2. ScrollFocusStatement
+   ---------------------------------------------------------------------------- */
+.mfx-focus-statement {
+  margin: 0;
+  font-family: var(--font-display, 'Bricolage Grotesque', system-ui, sans-serif);
+  font-size: clamp(1.85rem, 4.1vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1.16;
+  letter-spacing: -0.028em;
+  color: var(--ink, #f4f6fb);
+  text-wrap: balance;
+}
+
+.mfx-focus-word {
+  display: inline-block;
+  will-change: opacity, filter;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mfx-focus-word {
+    will-change: auto;
+    opacity: 1 !important;
+    filter: none !important;
+  }
+}
+
+/* ----------------------------------------------------------------------------
+   3. ScanlineGraphic
+   ---------------------------------------------------------------------------- */
+.mfx-scanline-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.mfx-scanline-clip {
+  width: 100%;
+  will-change: clip-path;
+}
+
+.mfx-scanline-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 680px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mfx-scanline-clip {
+    will-change: auto;
+    clip-path: inset(0 0% 0 0) !important;
+  }
+}
+
+/* ----------------------------------------------------------------------------
+   4. ScrollHairline
+   ---------------------------------------------------------------------------- */
+.mfx-hairline-wrap {
+  width: 100%;
+  height: 1px;
+  overflow: hidden;
+}
+
+.mfx-hairline-bar {
+  display: block;
+  width: 100%;
+  height: 1px;
+  background-color: var(--hairline, rgba(154, 170, 207, 0.16));
+  transform-origin: left center;
+}
+
+/* ----------------------------------------------------------------------------
+   5. OdometerNumber
+   ---------------------------------------------------------------------------- */
+.mfx-odometer {
+  display: inline-flex;
+  align-items: baseline;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+  line-height: 1.24;
+  vertical-align: baseline;
+}
+
+.mfx-odometer-slot {
+  position: relative;
+  display: inline-block;
+  height: 1.24em;
+  overflow: hidden;
+  vertical-align: bottom;
+  -webkit-mask-image: linear-gradient(
+    180deg,
+    transparent 0%,
+    #000 5%,
+    #000 95%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    180deg,
+    transparent 0%,
+    #000 5%,
+    #000 95%,
+    transparent 100%
+  );
+}
+
+.mfx-odometer-strip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  will-change: transform;
+}
+
+.mfx-odometer-digit {
+  display: block;
+  height: 1.24em;
+  line-height: 1.24em;
+  text-align: center;
+}
+
+.mfx-odometer-static {
+  display: inline-block;
+  line-height: 1.24em;
+}
+
+.mfx-odometer-suffix {
+  display: inline-block;
+  line-height: 1.24em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mfx-odometer-strip {
+    will-change: auto;
+  }
+}

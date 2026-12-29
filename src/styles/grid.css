@@ -1,0 +1,138 @@
+/* ==========================================================================
+   Portfolio v3 — Strict 12-Column Editorial Grid
+   Desktop: 12 cols | Tablet (<=1023px): 8 cols | Mobile (<=639px): 4 cols
+   ========================================================================== */
+
+.grid-12 {
+  width: 100%;
+  max-width: var(--grid-max, 1380px);
+  margin-inline: auto;
+  padding-inline: var(--grid-pad, clamp(1.25rem, 3.5vw, 2.75rem));
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--grid-gap, clamp(1rem, 2vw, 1.5rem));
+}
+
+.grid-12 > * {
+  min-width: 0;
+}
+
+/* Column Spans (composable with .start-* in any class order) */
+.col-1,
+.col-2,
+.col-3,
+.col-4,
+.col-5,
+.col-6,
+.col-7,
+.col-8,
+.col-9,
+.col-10,
+.col-11,
+.col-12 {
+  grid-column: var(--col-start, auto) / span var(--col-span, 12);
+}
+
+.col-1 { --col-span: 1; }
+.col-2 { --col-span: 2; }
+.col-3 { --col-span: 3; }
+.col-4 { --col-span: 4; }
+.col-5 { --col-span: 5; }
+.col-6 { --col-span: 6; }
+.col-7 { --col-span: 7; }
+.col-8 { --col-span: 8; }
+.col-9 { --col-span: 9; }
+.col-10 { --col-span: 10; }
+.col-11 { --col-span: 11; }
+.col-12 { --col-span: 12; }
+
+/* Explicit Start Columns */
+.start-1,
+.start-2,
+.start-3,
+.start-4,
+.start-5,
+.start-6,
+.start-7,
+.start-8,
+.start-9,
+.start-10,
+.start-11,
+.start-12 {
+  grid-column-start: var(--col-start);
+}
+
+.start-1 { --col-start: 1; }
+.start-2 { --col-start: 2; }
+.start-3 { --col-start: 3; }
+.start-4 { --col-start: 4; }
+.start-5 { --col-start: 5; }
+.start-6 { --col-start: 6; }
+.start-7 { --col-start: 7; }
+.start-8 { --col-start: 8; }
+.start-9 { --col-start: 9; }
+.start-10 { --col-start: 10; }
+.start-11 { --col-start: 11; }
+.start-12 { --col-start: 12; }
+
+/* Tablet Collapse: 8 Columns (zero implicit track overflow) */
+@media (max-width: 1023px) {
+  .grid-12 {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+
+  .col-9,
+  .col-10,
+  .col-11,
+  .col-12 {
+    --col-span: 8;
+  }
+
+  .start-1,
+  .start-2,
+  .start-3,
+  .start-4,
+  .start-5,
+  .start-6,
+  .start-7,
+  .start-8,
+  .start-9,
+  .start-10,
+  .start-11,
+  .start-12 {
+    --col-start: auto;
+  }
+}
+
+/* Mobile Collapse: 4 Columns (zero implicit track overflow) */
+@media (max-width: 639px) {
+  .grid-12 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .col-5,
+  .col-6,
+  .col-7,
+  .col-8,
+  .col-9,
+  .col-10,
+  .col-11,
+  .col-12 {
+    --col-span: 4;
+  }
+
+  .start-1,
+  .start-2,
+  .start-3,
+  .start-4,
+  .start-5,
+  .start-6,
+  .start-7,
+  .start-8,
+  .start-9,
+  .start-10,
+  .start-11,
+  .start-12 {
+    --col-start: auto;
+  }
+}

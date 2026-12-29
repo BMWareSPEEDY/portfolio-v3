@@ -1,0 +1,70 @@
+/* ==========================================================================
+   Portfolio v3 — Golden-Ratio Single-Accent Design Tokens
+   Palette: Deep Cobalt-Slate Atmosphere + Single Signal Lime Accent (#b3f24f)
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* Atmosphere & Surfaces */
+  --bg-deep: #080d17;
+  --bg-mid: #14213d;
+  --bg-atmosphere: #0d1526;
+  --bg-surface: rgba(20, 33, 61, 0.36);
+  --bg-surface-strong: rgba(20, 33, 61, 0.62);
+  --bg-overlay: rgba(8, 13, 23, 0.92);
+
+  /* Ink Hierarchy */
+  --ink: #f4f6fb;
+  --ink-muted: #9aaacf;
+  --ink-subtle: #8092ba;
+
+  /* Single Chromatic Accent — Signal Lime (14.6:1 on #080d17) */
+  --accent: #b3f24f;
+  --accent-ink: #080d17;
+  --accent-dim: rgba(179, 242, 79, 0.14);
+  --accent-border: rgba(179, 242, 79, 0.38);
+
+  /* Hairlines */
+  --hairline: rgba(154, 170, 207, 0.16);
+  --hairline-strong: rgba(154, 170, 207, 0.3);
+
+  /* Typography */
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --text-sm: clamp(0.875rem, 0.85rem + 0.15vw, 0.9375rem);
+  --text-base: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.35vw, 1.3125rem);
+  --text-xl: clamp(1.375rem, 1.15rem + 0.9vw, 1.875rem);
+  --text-2xl: clamp(1.75rem, 1.3rem + 1.8vw, 2.75rem);
+  --text-3xl: clamp(2.25rem, 1.5rem + 3vw, 4rem);
+  --text-hero: clamp(2.6rem, 1.4rem + 4.8vw, 5.5rem);
+
+  /* Motion Curves */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* Layout & Spacing */
+  --grid-max: 1380px;
+  --grid-pad: clamp(1.25rem, 3.5vw, 2.75rem);
+  --grid-gap: clamp(1rem, 2vw, 1.5rem);
+  --section-space: clamp(4.5rem, 10vw, 9.5rem);
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Z-Index Scale */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-nav: 50;
+  --z-overlay: 80;
+  --z-modal: 100;
+}
