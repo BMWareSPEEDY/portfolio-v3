@@ -350,7 +350,7 @@ export const projectsData = {
       description:
         'A real-time object-detection system with a live browser dashboard. A webcam feed is processed by a custom-trained YOLOv8 model, and annotated frames plus incident statistics stream to a dashboard over WebSockets. Detections are graded by severity, screenshots are captured automatically, and incident history is persisted and replayable. Built with Flask, Flask-SocketIO, and OpenCV.',
       tags: ['Flask', 'Socket.IO', 'YOLOv8', 'OpenCV'],
-      github: '',
+      github: 'https://github.com/BMWareSPEEDY/Aarohan_project',
       showcase: false
     },
     {
@@ -531,7 +531,7 @@ export const projectsData = {
       description:
         'An on-device multimodal inference engine for iOS. A working MLX pipeline loads a 1.6B vision-language model, caches chat sessions, warms the Metal GPU, and streams generation at around 40 tokens per second with strict memory guardrails. The long-term goal is a fully offline visual accessibility assistant with camera capture, text to speech, and voice follow-ups; the engine is complete while the accessibility app is still under construction.',
       tags: ['MLX', 'SwiftUI', 'Vision-Language', 'On-Device'],
-      github: ''
+      github: 'https://github.com/BMWareSPEEDY/Lens'
     },
     {
       id: 'iphone-13-ai',
