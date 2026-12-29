@@ -338,7 +338,7 @@ export const projectsData = {
       description:
         'A multi-label deep learning pipeline for detecting 12 knee-MRI abnormalities from DICOM studies, built for a medical-imaging competition. It decodes each MRI study, maps six anatomical series slots, and fine-tunes vision backbones such as DINOv2 and ConvNeXt with a positive-weighted smooth BCE loss. Training uses four-fold cross-validation, test-time augmentation, and pseudo-labeling, with a dedicated per-class AUC evaluator scoring the final submission.',
       tags: ['PyTorch', 'Transformers', 'DINOv2', 'pydicom', 'Medical Imaging'],
-      github: '',
+      github: 'https://github.com/BMWareSPEEDY/rsna-knee-abnormalities',
       showcase: false
     },
     {
