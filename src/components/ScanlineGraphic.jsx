@@ -2,17 +2,19 @@ import { useRef } from 'react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react';
 import './motion-fx.css';
 
+// Clean, minimal F1 ground-effect side-profile silhouette in monospace ASCII.
+// Balanced height-to-length ratio with Corsa Red DRS/airbox accent.
 const F1_ASCII = [
-  '   ___                 __                                       ',
-  '  /   \\               /  \\                                      ',
-  ' |  =  |_____________/____\\______                               ',
-  ' |_____|________|_________|______\\_______                       ',
-  '    |  |   ____ |  _____  |   ___________\\__________            ',
-  '    |__|  /    \\|_/     \\_|  /                      \\_____      ',
-  '    /___\\| (()) |________|__|  ____            ____       \\__   ',
-  '   /     |\\____/____________\\_/    \\__________/    \\_________|  ',
-  '  |______|____________________| (()) ________| (()) |________|  ',
-  '                               \\____/         \\____/            ',
+  '  .-----.                 .---.                                  ',
+  '  | === |________________/  o  \\                                 ',
+  '  |-----|               /  ===  \\___                             ',
+  '   |   |_______________/   ____     \\____                        ',
+  '   |   |     _________/   /    \\___      \\_________              ',
+  '   |---|    /  ____  \\___/         \\_____          \\_____        ',
+  '       |   /  /    \\                     \\____   ____    \\___    ',
+  '   .___|__/  |  ()  |_________________________| /    \\       \\__ ',
+  '  |_______\\   \\____/___________________________|  ()  |_________|',
+  '           \\__/                                 \\____/           ',
 ];
 
 export default function ScanlineGraphic({ className = '' }) {
@@ -47,7 +49,7 @@ export default function ScanlineGraphic({ className = '' }) {
           style={{
             fontFamily: 'var(--font-mono)',
             fontSize: 'clamp(0.45rem, 1.05vw, 0.78rem)',
-            lineHeight: 1.25,
+            lineHeight: 1.18,
             letterSpacing: '0.02em',
             color: 'var(--ink-muted)',
             margin: 0,
@@ -62,7 +64,7 @@ export default function ScanlineGraphic({ className = '' }) {
               key={i}
               style={{
                 display: 'block',
-                color: i === 2 ? 'var(--accent)' : i <= 3 || i >= 8 ? 'var(--ink)' : 'var(--ink-muted)',
+                color: i === 1 ? 'var(--accent)' : i <= 2 || i >= 8 ? 'var(--ink)' : 'var(--ink-muted)',
               }}
             >
               {line}
