@@ -19,11 +19,11 @@
   --ink-muted: #9aaacf;
   --ink-subtle: #8092ba;
 
-  /* Single Chromatic Accent — Signal Lime (14.6:1 on #080d17) */
-  --accent: #b3f24f;
-  --accent-ink: #080d17;
-  --accent-dim: rgba(179, 242, 79, 0.14);
-  --accent-border: rgba(179, 242, 79, 0.38);
+  /* Single Chromatic Accent — Corsa Red */
+  --accent: #ef4444;
+  --accent-ink: #ffffff;
+  --accent-dim: rgba(239, 68, 68, 0.14);
+  --accent-border: rgba(239, 68, 68, 0.42);
 
   /* Hairlines */
   --hairline: rgba(154, 170, 207, 0.16);

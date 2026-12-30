@@ -14,7 +14,7 @@ export const profileInfo = {
   schoolShort: 'TISB, Bengaluru',
   location: 'Bengaluru, India',
   codingSince: 'Age 10',
-  focus: 'Robotics & ML',
+  focus: 'Robotics & Software',
   github: 'https://github.com/BMWareSPEEDY',
   email: 'ayanshpaliwal2012@gmail.com',
   portrait: 'assets/profile_picture_opt.webp',
@@ -26,7 +26,7 @@ export const profileInfo = {
     'I am a 9th-grade student at The International School Bangalore (TISB) focused on the intersection of robotics and machine learning, with a goal of contributing to open-source systems and building tools that have a lasting impact.',
     'My journey includes mastering all 10 levels of abacus by age 11, diving into programming across multiple languages since age 10, and leading teams in competitive robotics. Beyond academics, I hold a Red belt in Karate from Moo Duk Kwan and enjoy pushing my limits in sports.',
     'I believe in continuous learning and sharing what I build—using technology to create meaningful solutions, especially in education and sustainability.',
-    'Away from the keyboard, I am an avid Formula 1 fan—proudly supporting Max Verstappen with Red Bull Racing. I am deeply passionate about motorsport telemetry, race strategy, and clean automotive engineering, and I love BMW cars. That is where much of my focus on split-second decisions, peak performance, and actionable data comes from.'
+    'Away from the keyboard, I am an avid Formula 1 fan—proudly supporting Max Verstappen with Red Bull Racing. I am deeply passionate about race strategy, and clean automotive engineering, and I love BMW cars. That is where much of my focus on split-second decisions, peak performance, and actionable data comes from.'
   ],
   favoriteSubjects: ['Computer Science', 'Mathematics', 'Physics'],
   skills: {
@@ -146,7 +146,7 @@ export const projectsData = {
       description:
         'A physics-guided graph neural network that acts as a surrogate for the SWMM flood solver. It predicts street-level inundation depth and hazard across Bengaluru catchments in milliseconds, roughly 1,000 to 8,000 times faster than numerical simulation, and powers a live emergency-dispatch dashboard. The HydroGINE model fuses 32 scale-invariant physics features, gravity-gated message passing, and a dual-head hazard-classifier plus depth-regressor trained on real storm simulations. Ships with trained checkpoints, OSM-built city graphs, DEM data, a Flask inference API, a Streamlit explorer, and a written research paper.',
       tags: ['PyTorch', 'PyTorch Geometric', 'GNN', 'OSMnx', 'GeoPandas', 'Flask', 'Streamlit'],
-      github: 'https://github.com/BMWareSPEEDY/UrbanFlow_code_priv',
+      github: '',
       showcase: true,
       showcaseDescription:
         'Research-grade graph neural network that predicts urban flood depth and hazard in milliseconds, validated against SWMM simulations with a live dispatch dashboard.'
@@ -206,20 +206,6 @@ export const projectsData = {
       showcase: true,
       showcaseDescription:
         'Developed a privacy-first, offline workspace posture tracker using Tauri and MediaPipe, winning the Productivity Track Award at Hackmars 2026.'
-    },
-    {
-      id: 'meshcraft-ai',
-      title: 'MeshCraft AI — AI Mesh-to-Code Parametric 3D Editor',
-      status: 'Complete',
-      statusClass: 'shipped',
-      category: 'ai-ml',
-      description:
-        'An AI parametric 3D customizer that reverse-engineers dead STL or OBJ meshes into editable code. Upload a model and Gemini Vision reconstructs it as modular Manifold-3D JavaScript with semantic parameter sliders, then you refine it by prompt, for example to widen a feature by a few millimeters. Edits run as real-time WebAssembly constructive solid geometry inside a web worker, and exports are watertight STL. A split-screen Three.js viewport drives the full workspace.',
-      tags: ['Next.js 15', 'React 19', 'Three.js', 'WASM', 'Gemini', 'TypeScript'],
-      github: '',
-      showcase: true,
-      showcaseDescription:
-        'An AI editor that reverse-engineers 3D meshes into parametric code with semantic sliders and real-time WebAssembly solid modeling.'
     },
     {
       id: 'worldcup-predictor',
@@ -501,17 +487,6 @@ export const projectsData = {
   ],
   inProgress: [
     {
-      id: 'peek-voice',
-      title: 'VoiceTrend — Voice-Controlled Trend Dashboard',
-      status: 'In Progress',
-      statusClass: 'progress',
-      category: 'ai-ml',
-      description:
-        'A real-time voice interface for GitHub, Reddit, and Tradestie trending data using faster-whisper speech-to-text and a Streamlit dashboard. It normalizes a cross-platform hype score and supports voice-activated navigation through number mapping, all processed locally.',
-      tags: ['faster-whisper', 'Streamlit', 'STT', 'Voice'],
-      github: ''
-    },
-    {
       id: 'chess-bot-v2',
       title: 'Chess Bot v2 — AlphaZero-Style Engine',
       status: 'In Progress',
@@ -533,17 +508,6 @@ export const projectsData = {
       tags: ['MLX', 'SwiftUI', 'Vision-Language', 'On-Device'],
       github: 'https://github.com/BMWareSPEEDY/Lens'
     },
-    {
-      id: 'iphone-13-ai',
-      title: 'On-Phone LLM — Hand-Written GGUF Runtime',
-      status: 'R&D',
-      statusClass: 'progress',
-      category: 'ai-ml',
-      description:
-        'A from-scratch attempt to run a quantized language model locally on a phone using a hand-written GGUF parser with memory-mapped files, a custom tokenizer, and NEON-friendly math primitives, with no inference framework. Ambitious low-level research that currently stops short of end-to-end generation.',
-      tags: ['C++', 'GGUF', 'NEON', 'R&D'],
-      github: ''
-    }
   ]
 };
 

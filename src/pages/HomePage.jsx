@@ -52,11 +52,10 @@ const FEATURED_BUILD_IDS = [
   'semsearch',
   'wro26',
   'peek',
-  'ergolearn-ai',
-  'meshcraft-ai'
+  'ergolearn-ai'
 ];
 
-const BENCH_BUILD_IDS = ['local-ai', 'iphone-13-ai', 'chess-bot-v2', 'peek-voice'];
+const BENCH_BUILD_IDS = ['local-ai', 'chess-bot-v2'];
 
 function splitTitle(fullTitle) {
   const parts = String(fullTitle || '').split(/\s+—\s+/);
@@ -205,7 +204,7 @@ export default function HomePage({ onNavigate, onOpenBlog, onOpenProject }) {
                 I started coding at age 10, finished all 10 levels of abacus by 11, and hold a Red
                 belt in Karate at Moo Duk Kwan. Away from the bench, I follow Formula 1 closely —
                 supporting Max Verstappen and Red Bull Racing — and have a deep appreciation for BMW
-                engineering and motorsport telemetry.
+                engineering.
               </p>
             </div>
 
@@ -224,7 +223,7 @@ export default function HomePage({ onNavigate, onOpenBlog, onOpenProject }) {
               </div>
               <div className="bio-meta-item">
                 <dt>Focus</dt>
-                <dd>Robotics &amp; ML</dd>
+                <dd>Robotics &amp; Software</dd>
               </div>
             </dl>
 

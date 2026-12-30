@@ -167,7 +167,10 @@ export default function AboutPage() {
 
             <ol className="timeline-list">
               {(educationTimeline || []).map((stop, idx) => (
-                <li key={`${stop.school}-${idx}`} className="timeline-entry">
+                <li
+                  key={`${stop.school}-${idx}`}
+                  className={`timeline-entry${idx === (educationTimeline || []).length - 1 ? ' is-last' : ''}`}
+                >
                   <span className="timeline-node" aria-hidden="true" />
                   <div className="timeline-meta mono tabular-nums">
                     <span className="timeline-grade">{stop.period || stop.grade}</span>
@@ -189,7 +192,7 @@ export default function AboutPage() {
         <div className="grid-12">
           <div className="col-8 start-1 section-head">
             <h2 id="offtrack-heading" className="section-display">
-              Beyond the terminal.
+              Skills &amp; interests.
             </h2>
           </div>
 
